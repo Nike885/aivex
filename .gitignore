@@ -44,3 +44,6 @@ next-env.d.ts
 .env
 .env.local
 .env*.local
+
+# large video files (use external hosting)
+public/videos/*.mp4
